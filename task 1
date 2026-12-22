@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madhurima | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">My Portfolio</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="home-content">
+            <h3>Hello, I'm</h3>
+            <h1>Madhurima Doddikindi</h1>
+            <h2>B.Tech Data Science Student</h2>
+
+            <p>
+                Aspiring Software Engineer passionate about
+                programming, technology and building innovative projects.
+            </p>
+
+            <a href="#about" class="btn">Know More About Me</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2 class="heading">About Me</h2>
+
+        <div class="about-content">
+            <p>
+                I am a third-year B.Tech student specializing in Data Science.
+                I am interested in software development, programming and
+                learning new technologies.
+
+                I have knowledge of Python, C, HTML and CSS.
+                I am continuously improving my technical skills
+                and working on projects to gain practical experience.
+
+                My goal is to become a skilled Software Engineer
+                and build a successful career in the IT industry.
+            </p>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <h2 class="heading">My Education</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                <h3>B.Tech - Data Science</h3>
+                <p>Currently pursuing 3rd Year</p>
+                <p>Expected Graduation: 2028</p>
+            </div>
+
+            <div class="card">
+                <h3>Intermediate</h3>
+                <p>Add your college name</p>
+                <p>Add your passing year</p>
+            </div>
+
+            <div class="card">
+                <h3>SSC</h3>
+                <p>Add your school name</p>
+                <p>Add your passing year</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2 class="heading">Technical Skills</h2>
+
+        <div class="skills-container">
+            <div class="skill">Python</div>
+            <div class="skill">C Programming</div>
+            <div class="skill">HTML5</div>
+            <div class="skill">CSS3</div>
+            <div class="skill">Django</div>
+            <div class="skill">SQL</div>
+            <div class="skill">Data Science</div>
+            <div class="skill">Machine Learning</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2 class="heading">My Projects</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                <h3>Sentiment Analysis</h3>
+                <p>
+                    A Python-based project that analyzes text
+                    and identifies positive and negative sentiments.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Zomato Data Analysis</h3>
+                <p>
+                    Analyzing restaurant data using Python,
+                    Pandas and Matplotlib.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Personal Portfolio</h3>
+                <p>
+                    A responsive personal portfolio website
+                    developed using HTML5 and CSS3.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2 class="heading">Contact Me</h2>
+
+        <div class="contact-content">
+            <p>Email: your-email@gmail.com</p>
+
+            <p>
+                LinkedIn:
+                <a href="https://www.linkedin.com/" target="_blank">
+                    My LinkedIn Profile
+                </a>
+            </p>
+
+            <p>
+                GitHub:
+                <a href="https://github.com/" target="_blank">
+                    My GitHub Profile
+                </a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Madhurima Doddikindi | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #172554;
+    padding: 18px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+/* Home Section */
+.home {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(135deg, #dbeafe, #eff6ff);
+}
+
+.home-content h3 {
+    font-size: 25px;
+    color: #2563eb;
+}
+
+.home-content h1 {
+    font-size: 45px;
+    margin: 15px 0;
+    color: #172554;
+}
+
+.home-content h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.home-content p {
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 600px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background-color: #172554;
+}
+
+/* Common Section */
+.section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.heading {
+    font-size: 32px;
+    color: #172554;
+    margin-bottom: 35px;
+}
+
+/* About Section */
+.about-content {
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+/* Education and Projects */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+/* Skills Section */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.skill {
+    background-color: #172554;
+    color: white;
+    padding: 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background-color: #2563eb;
+    transform: scale(1.05);
+}
+
+/* Contact Section */
+.contact-content {
+    font-size: 17px;
+    line-height: 2.5;
+}
+
+.contact-content a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .home-content h1 {
+        font-size: 32px;
+    }
+
+    .home-content h2 {
+        font-size: 20px;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section {
+        padding: 50px 6%;
+    }
+}
+
+@media (max-width: 400px) {
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+}
